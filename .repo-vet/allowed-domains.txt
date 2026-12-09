@@ -1,0 +1,7 @@
+# Domains that may be linked without a per-finding review. One per line, subdomains covered.
+# Add only public, general references that say nothing about who runs the repo.
+github.com
+githubusercontent.com
+python.org
+opensource.org
+choosealicense.com

@@ -1,0 +1,13 @@
+# Private term list for repo-vet. Keep the real one OUTSIDE the repository
+# and point REPO_VET_DENYLIST (or --denylist) at it. Never commit it.
+#
+# block: a term that must never appear
+# review: a term to look at each time (common words, public services you also use)
+# block re: / review re: a regular expression (case-insensitive)
+
+block: Acme Widgets
+block: acmewidgets.example
+block: build-server-01
+block: jordan@
+review: Jordan
+block re: \bACME-\d{3,}\b
